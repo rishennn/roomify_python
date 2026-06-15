@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ikea",
+    "name": "IKEA Design",
+    "logoText": "IKEA",
+    "logoBg": "bg-amber-400 text-blue-800",
+    "catalog": [
+      { "id": "ik-1", "name": "Luxury Sofa 3-Seater", "width": 2.2, "height": 0.95 },
+      { "id": "ik-2", "name": "Queen Bed Frame", "width": 1.7, "height": 2.1 },
+      { "id": "ik-3", "name": "Coffee Table", "width": 1.1, "height": 0.6 },
+      { "id": "ik-4", "name": "PAX Mega Wardrobe", "width": 3.0, "height": 0.65 },
+      { "id": "ik-5", "name": "KALLAX Shelving Unit XL", "width": 1.5, "height": 0.4 },
+      { "id": "ik-6", "name": "VIMLE Large U-Shape Sofa", "width": 3.4, "height": 2.4 }
+    ]
+  },
+  {
+    "id": "hoff",
+    "name": "Hoff Premium",
+    "logoText": "Hoff",
+    "logoBg": "bg-red-600 text-white",
+    "catalog": [
+      { "id": "hf-1", "name": "TV Console Long", "width": 1.8, "height": 0.45 },
+      { "id": "hf-2", "name": "Accent Chair", "width": 0.8, "height": 0.85 },
+      { "id": "hf-3", "name": "Potted Fig Minimal", "width": 0.4, "height": 0.4 },
+      { "id": "hf-4", "name": "Presidential Corner Desk", "width": 2.0, "height": 1.6 },
+      { "id": "hf-5", "name": "King Size Luxury Bed", "width": 2.2, "height": 2.3 },
+      { "id": "hf-6", "name": "Sideboard for Dining Room", "width": 1.9, "height": 0.5 }
+    ]
+  },
+  {
+    "id": "domus",
+    "name": "Domus Hypermarket",
+    "logoText": "Domus",
+    "logoBg": "bg-orange-500 text-white",
+    "catalog": [
+      { "id": "dm-1", "name": "Corner Sofa \"Gyumri\"", "width": 2.8, "height": 1.6 },
+      { "id": "dm-2", "name": "Dining Table Extensible", "width": 1.6, "height": 0.9 },
+      { "id": "dm-3", "name": "Office Chair Ergonomic", "width": 0.65, "height": 0.65 },
+      { "id": "dm-4", "name": "Wardrobe 3-Door", "width": 1.5, "height": 0.6 },
+      { "id": "dm-5", "name": "Banqueting Table Massive", "width": 2.4, "height": 1.1 },
+      { "id": "dm-6", "name": "Modular Kitchen Wall Set", "width": 4.0, "height": 0.6 }
+    ]
+  },
+  {
+    "id": "ashot-mebel",
+    "name": "Ashot Furniture (Grand Mebel)",
+    "logoText": "AM",
+    "logoBg": "bg-slate-800 text-amber-400",
+    "catalog": [
+      { "id": "am-1", "name": "Solid Oak Dining Table", "width": 2.0, "height": 1.0 },
+      { "id": "am-2", "name": "Classic Wooden Chair", "width": 0.45, "height": 0.5 },
+      { "id": "am-3", "name": "Carved Sideboard", "width": 1.7, "height": 0.55 },
+      { "id": "am-4", "name": "Grand Showcase Cabinet", "width": 2.1, "height": 0.65 },
+      { "id": "am-5", "name": "Handmade Billiard Table", "width": 2.84, "height": 1.42 },
+      { "id": "am-6", "name": "Vintage Oak Wardrobe", "width": 2.2, "height": 0.7 }
+    ]
+  },
+  {
+    "id": "zeta",
+    "name": "Zeta Yerevan",
+    "logoText": "Zeta",
+    "logoBg": "bg-blue-600 text-white",
+    "catalog": [
+      { "id": "zt-1", "name": "Modern Kitchen Island", "width": 2.1, "height": 0.9 },
+      { "id": "zt-2", "name": "Bar Stool Minimal", "width": 0.4, "height": 0.4 },
+      { "id": "zt-3", "name": "Bookshelf Industrial", "width": 1.2, "height": 0.35 },
+      { "id": "zt-4", "name": "Conference Room Table XL", "width": 3.6, "height": 1.2 },
+      { "id": "zt-5", "name": "L-Shaped Executive Desk", "width": 2.2, "height": 1.8 },
+      { "id": "zt-6", "name": "Lounge Soft Pouf Set", "width": 1.3, "height": 1.3 }
+    ]
+  },
+  {
+    "id": "shinarar",
+    "name": "Vega (Mebeli Ashkharh)",
+    "logoText": "Vega",
+    "logoBg": "bg-red-700 text-yellow-300",
+    "catalog": [
+      { "id": "vg-1", "name": "Orthopedic Mattress Double", "width": 1.6, "height": 2.0 },
+      { "id": "vg-2", "name": "Nightstand with Drawers", "width": 0.5, "height": 0.45 },
+      { "id": "vg-3", "name": "Kids Bed \"Lego\"", "width": 1.4, "height": 0.7 },
+      { "id": "vg-4", "name": "Family Wardrobe Complex", "width": 2.6, "height": 0.6 },
+      { "id": "vg-5", "name": "Giant Corner Sofa Matrix", "width": 3.2, "height": 2.1 },
+      { "id": "vg-6", "name": "Computer Desk Workspace", "width": 1.4, "height": 0.7 }
+    ]
+  },
+  {
+    "id": "jermuk-wood",
+    "name": "Jermuk Group Woodworking",
+    "logoText": "JGW",
+    "logoBg": "bg-emerald-700 text-white",
+    "catalog": [
+      { "id": "jw-1", "name": "Garden Bench Walnut", "width": 1.5, "height": 0.6 },
+      { "id": "jw-2", "name": "Outdoor Coffee Table", "width": 0.8, "height": 0.8 },
+      { "id": "jw-3", "name": "Rocking Chair Eco", "width": 0.7, "height": 1.1 },
+      { "id": "jw-4", "name": "Veranda Dining Table Long", "width": 2.5, "height": 1.0 },
+      { "id": "jw-5", "name": "Heavy Wooden Swing Base", "width": 2.2, "height": 1.4 },
+      { "id": "jw-6", "name": "Pergola Floor Flooring Set", "width": 3.0, "height": 3.0 }
+    ]
+  },
+  {
+    "id": "kilikia-design",
+    "name": "Kilikia Home & Decor",
+    "logoText": "Kilikia",
+    "logoBg": "bg-amber-900 text-stone-100",
+    "catalog": [
+      { "id": "kl-1", "name": "Premium Leather Chesterfield", "width": 2.4, "height": 1.0 },
+      { "id": "kl-2", "name": "Dressing Table with Mirror", "width": 1.1, "height": 0.5 },
+      { "id": "kl-3", "name": "Pouffe Velvet", "width": 0.5, "height": 0.5 },
+      { "id": "kl-4", "name": "Wall Shelving Unit", "width": 0.9, "height": 0.25 },
+      { "id": "kl-5", "name": "Royal Canopy Bed Frame", "width": 2.3, "height": 2.4 },
+      { "id": "kl-6", "name": "U-Shaped Exhibition Sofa", "width": 3.6, "height": 3.0 }
+    ]
+  },
+  {
+    "id": "tufenkian-art",
+    "name": "Tufenkian Artisan Carpets & Furniture",
+    "logoText": "TA",
+    "logoBg": "bg-stone-900 text-amber-500",
+    "catalog": [
+      { "id": "tf-1", "name": "Handcrafted Coffee Table", "width": 1.2, "height": 1.2 },
+      { "id": "tf-2", "name": "Traditional Pattern Armchair", "width": 0.85, "height": 0.85 },
+      { "id": "tf-3", "name": "Console Table Narrow", "width": 1.4, "height": 0.35 },
+      { "id": "tf-4", "name": "Grand Area Rug Base (Visual)", "width": 3.5, "height": 2.5 },
+      { "id": "tf-5", "name": "Carved Wooden Chest", "width": 1.3, "height": 0.65 },
+      { "id": "tf-6", "name": "Authentic Banquet Long Table", "width": 2.6, "height": 1.0 }
+    ]
+  }
+]
